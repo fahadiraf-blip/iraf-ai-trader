@@ -1,7 +1,15 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "iraf-ai-trader-test",
   "main": "worker.py",
   "compatibility_date": "2026-12-05",
-  "compatibility_flags": ["python_workers"]
+  "compatibility_flags": ["python_workers"],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "iraf-ai-trader-db",
+      "database_id": "c9c5762f-90d4-41b1-a697-ec230dc00043"
+    }
+  ]
 }
